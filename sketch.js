@@ -8,13 +8,13 @@ let reset = false;
 let shakeChance = 0;
 let opn, shake, video;
 function preload(){
-  img = loadImage('/images/soda1.png');
-  bebas = loadFont('/fonts/BebasNeue-Regular.ttf');
-  hel = loadFont('/fonts/Helvetica.ttf');
-  fut = loadFont('/fonts/FuturaCyrillicMedium.ttf');
-  hel2 = loadFont('/fonts/helvetica-light.ttf');
-  opn = createAudio('/audio/open.mp3');
-  shake = createAudio('/audio/shake.mp3');
+  img = loadImage('images/soda1.png');
+  bebas = loadFont('fonts/BebasNeue-Regular.ttf');
+  hel = loadFont('fonts/Helvetica.ttf');
+  fut = loadFont('fonts/FuturaCyrillicMedium.ttf');
+  hel2 = loadFont('fonts/helvetica-light.ttf');
+  opn = createAudio('audio/open.mp3');
+  shake = createAudio('audio/shake.mp3');
 
 }
 
@@ -27,7 +27,7 @@ function setup() {
   shake.play();
   shake.volume(0);
   shake.stop();  
-  video = createVideo('/audio/explode.mp4');
+  video = createVideo('audio/explode.mp4');
   video.hide();
 }
 
